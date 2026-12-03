@@ -7,7 +7,7 @@ name = "dcc-mcp-gaea"
 version = "0.1.2"
 description = "Typed Gaea Build Swarm adapter for DCC-MCP"
 requires-python = ">=3.7"
-dependencies = ["dcc-mcp-core>=0.20.23", "Pillow>=9"]
+dependencies = ["dcc-mcp-core>=0.22.2", "Pillow>=9"]
 
 [project.scripts]
 dcc-mcp-gaea = "dcc_mcp_gaea.server:main"
