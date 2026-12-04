@@ -30,9 +30,40 @@ Supported overrides: exposed **numeric** variables with declared bounds, mutatio
 
 ## Configure and run
 
-Install this package in a project environment, then set `DCC_MCP_GAEA_CONFIG` to an operator-owned JSON file matching `examples/config.example.json`. Supply an installed `Gaea.Swarm.exe` and a terrain graph previously built and audited in Gaea. Hashes bind the exact executable and template. Review the graph's output paths and post-build script before registering it; hashing does not establish trust in third-party graphs.
+`dccmcp` is the primary control path for shell-capable agents; `dcc-mcp-cli` remains a compatibility entry point. If `dccmcp` is missing, install an official release. Download the installer, review it, and only then run it:
 
-Run `dcc-mcp-gaea`, then discover `gaea-terrain` through `dcc-mcp-cli search`. Load the skill, inspect templates, plan the command, and invoke `build_terrain`. Use the shared Core job status/cancellation interface. No port or GUI PID is hardcoded.
+```bash
+# Linux/macOS
+curl -fL https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-cli/main/scripts/install-cli.sh -o install-cli.sh
+cat install-cli.sh
+# After reviewing the file:
+sh ./install-cli.sh
+```
+
+```powershell
+# Windows PowerShell
+Invoke-WebRequest https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-cli/main/scripts/install-cli.ps1 -OutFile .\install-cli.ps1
+Get-Content -Raw .\install-cli.ps1
+# After reviewing the file and subject to the current execution policy:
+& .\install-cli.ps1
+```
+
+The official installer validates the release manifest and CLI SHA-256. That is an integrity check, not a digital signature. Never pipe a remote installer directly into a shell or bypass the machine's script execution policy. Keep an installed CLI current with `dccmcp update check` and `dccmcp update apply`; agents must ask the user before downloading or staging an update.
+
+Install this package and the skill in a project environment:
+
+```bash
+python -m pip install "dcc-mcp-gaea>=0.1.2"
+dccmcp marketplace inspect dcc-mcp-gaea
+dccmcp marketplace install dcc-mcp-gaea
+dccmcp load-skill gaea-terrain --dcc-type gaea
+```
+
+This adapter requires `dcc-mcp-core>=0.22.2` and supports Python 3.7 or newer. Use `dccmcp list` to select a live instance before calling a skill tool. For a custom build, install this repository in editable mode instead of using the marketplace package.
+
+Set `DCC_MCP_GAEA_CONFIG` to an operator-owned JSON file matching `examples/config.example.json`. Supply an installed `Gaea.Swarm.exe` and a terrain graph previously built and audited in Gaea. Hashes bind the exact executable and template. Review the graph's output paths and post-build script before registering it; hashing does not establish trust in third-party graphs.
+
+Run `dcc-mcp-gaea`, then discover `gaea-terrain` through `dccmcp search --query "terrain" --dcc-type gaea`. Follow the returned `next_step` before calling a tool. Inspect templates, plan the command, and invoke `build_terrain`. Use the shared Core job status/cancellation interface. No port or GUI PID is hardcoded.
 
 The current server configuration declares `server_version` and `adapter_version`
 as `0.1.0`, independently of the installed distribution version. Check the
