@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.1.3](https://github.com/dcc-mcp/dcc-mcp-gaea/compare/v0.1.2...v0.1.3) (2026-12-06)
+
+
+### Bug Fixes
+
+* require DCC-MCP Core 0.22.2 ([#12](https://github.com/dcc-mcp/dcc-mcp-gaea/issues/12)) ([593159f](https://github.com/dcc-mcp/dcc-mcp-gaea/commit/593159f1dc060ffb279848a62a36c2ce73fa0361))
+
+
+### Documentation
+
+* clarify Gaea version reporting ([590390b](https://github.com/dcc-mcp/dcc-mcp-gaea/commit/590390bde9876cf34cb2621f0559564e8d68dba5))
+* refresh the generated DCC-MCP host matrix pointer ([89c0a77](https://github.com/dcc-mcp/dcc-mcp-gaea/commit/89c0a775df4a5236885e7b864bf40b1aff93200e))
+* refresh the generated DCC-MCP host matrix pointer ([9a5465f](https://github.com/dcc-mcp/dcc-mcp-gaea/commit/9a5465f902cab96b928022ccc9ce7eda7b34d4e3))
+* refresh the generated DCC-MCP host matrix pointer ([#10](https://github.com/dcc-mcp/dcc-mcp-gaea/issues/10)) ([63785a3](https://github.com/dcc-mcp/dcc-mcp-gaea/commit/63785a39891742a1ed1dc6984e1187893b41469e))
+* standardize dccmcp CLI installation path ([#13](https://github.com/dcc-mcp/dcc-mcp-gaea/issues/13)) ([d08b350](https://github.com/dcc-mcp/dcc-mcp-gaea/commit/d08b3503b51ce848a49bc4ecacbf63925c375b84))
+
 ## [0.1.2](https://github.com/dcc-mcp/dcc-mcp-gaea/compare/v0.1.1...v0.1.2) (2026-10-16)
 
 
