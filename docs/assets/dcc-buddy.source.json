@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "source": "dcc-mcp/artwork",
+  "revision": "93d5f7b55ddb6877c1e3857d3e64252e6b17d667",
+  "parent": "0.2.0-rc.1",
+  "host": "gaea",
+  "product": "DCC Buddy for Gaea",
+  "manifest": "studio/adapters/manifest.json",
+  "manifestSha256": "29e3a18cd433cdf2c53e8a2fc39cbd134d61b2cbda1989c59490e35a804f4e74",
+  "status": "candidate",
+  "signoff": "pending",
+  "usage": {
+    "readmes": [
+      "README.md"
+    ],
+    "installation": "README.md",
+    "wheel": "dcc_mcp_gaea/artwork",
+    "colors": "unchanged",
+    "minimumWidth": {
+      "lockup": 480,
+      "icon": 16
+    }
+  },
+  "files": [
+    {
+      "source": "studio/adapters/gaea/lockup-light.svg",
+      "path": "docs/assets/dcc-buddy-gaea.svg",
+      "sha256": "d98b14f80ac75313423c961e0d3e350b7ae4d9ef5274016951a453a338f13a1e"
+    },
+    {
+      "source": "studio/adapters/gaea/lockup-dark.svg",
+      "path": "docs/assets/dcc-buddy-gaea-dark.svg",
+      "sha256": "6daa97b804aaaf69e1a798d00dd1b452cafc52a6a1d05104edfd72fbe2abf649"
+    },
+    {
+      "source": "studio/adapters/gaea/icon-light.svg",
+      "path": "docs/assets/dcc-buddy-gaea-icon.svg",
+      "sha256": "66d2356894a7087166d8b4bc891d7c330951c8c8718fd56293036f73d8f09a79"
+    },
+    {
+      "source": "studio/adapters/gaea/icon-dark.svg",
+      "path": "docs/assets/dcc-buddy-gaea-icon-dark.svg",
+      "sha256": "6ac22f2add44ed5f5d9e0a21cf43ebea919630fd6f4798b3ab001327a4132ca7"
+    }
+  ]
+}
