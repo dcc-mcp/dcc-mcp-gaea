@@ -1,10 +1,10 @@
 # DCC Buddy for Gaea
 
 <picture>
-  <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-gaea-icon-dark.svg" width="32" height="32">
-  <source media="(max-width: 540px)" srcset="docs/assets/dcc-buddy-gaea-icon.svg" width="32" height="32">
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-gaea-dark.svg">
-  <img src="docs/assets/dcc-buddy-gaea.svg" alt="DCC Buddy for Gaea" width="600">
+  <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/gaea/icon-dark.svg" width="32" height="32">
+  <source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/gaea/icon-light.svg" width="32" height="32">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/gaea/lockup-dark.svg">
+  <img src="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/gaea/lockup-light.svg" alt="DCC Buddy for Gaea" width="600">
 </picture>
 
 Typed Gaea Build Swarm integration for DCC-MCP. Initial implementation; **real Gaea builds and Unreal imports have not yet been validated**.
@@ -39,8 +39,8 @@ Supported overrides: exposed **numeric** variables with declared bounds, mutatio
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-gaea-icon-dark.svg">
-    <img src="docs/assets/dcc-buddy-gaea-icon.svg" width="32" height="32" alt="" align="middle">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/gaea/icon-dark.svg">
+    <img src="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/gaea/icon-light.svg" width="32" height="32" alt="" align="middle">
   </picture>
   Run <code>dcc-mcp-gaea</code> as a standalone coordinator. Plan terrain jobs locally. Live builds and Unreal imports remain unverified.
 </p>
