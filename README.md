@@ -1,4 +1,11 @@
-# dcc-mcp-gaea
+# DCC Buddy for Gaea
+
+<picture>
+  <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-gaea-icon-dark.svg" width="32" height="32">
+  <source media="(max-width: 540px)" srcset="docs/assets/dcc-buddy-gaea-icon.svg" width="32" height="32">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-gaea-dark.svg">
+  <img src="docs/assets/dcc-buddy-gaea.svg" alt="DCC Buddy for Gaea" width="600">
+</picture>
 
 Typed Gaea Build Swarm integration for DCC-MCP. Initial implementation; **real Gaea builds and Unreal imports have not yet been validated**.
 
@@ -29,6 +36,14 @@ Six tools inspect operator-registered templates, plan supported CLI arguments, e
 Supported overrides: exposed **numeric** variables with declared bounds, mutation seed, configured profile, configured region, and cache bypass. No arbitrary shell commands, activation, arbitrary graph edits, downloads or purchases are exposed.
 
 ## Configure and run
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-gaea-icon-dark.svg">
+    <img src="docs/assets/dcc-buddy-gaea-icon.svg" width="32" height="32" alt="" align="middle">
+  </picture>
+  Run <code>dcc-mcp-gaea</code> as a standalone coordinator. Plan terrain jobs locally. Live builds and Unreal imports remain unverified.
+</p>
 
 `dccmcp` is the primary control path for shell-capable agents; `dcc-mcp-cli` remains a compatibility entry point. If `dccmcp` is missing, install an official release. Download the installer, review it, and only then run it:
 
