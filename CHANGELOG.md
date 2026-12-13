@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.1.4](https://github.com/dcc-mcp/dcc-mcp-gaea/compare/v0.1.3...v0.1.4) (2026-12-13)
+
+
+### Features
+
+* refresh DCC Buddy branding for Gaea ([bb1929e](https://github.com/dcc-mcp/dcc-mcp-gaea/commit/bb1929ef46574e0226107724a9c7aa7f9e63eba7))
+* refresh DCC Buddy branding for Gaea ([da592cb](https://github.com/dcc-mcp/dcc-mcp-gaea/commit/da592cb2bc4a904f7f7542782bd295f24952c67f))
+
+
+### Documentation
+
+* pin published package images to the artwork revision ([c04053d](https://github.com/dcc-mcp/dcc-mcp-gaea/commit/c04053dcd0fca70fd4218bb9408b24f3b455b996))
+* regenerate the DCC Buddy host matrix pointer ([cfa1019](https://github.com/dcc-mcp/dcc-mcp-gaea/commit/cfa1019700797315b45dfa47143d91493db0896e))
+* regenerate the DCC Buddy host matrix pointer ([0ba27fb](https://github.com/dcc-mcp/dcc-mcp-gaea/commit/0ba27fbbcc50650785aa57bb2409564a77537f40))
+
 ## [0.1.3](https://github.com/dcc-mcp/dcc-mcp-gaea/compare/v0.1.2...v0.1.3) (2026-12-06)
 
 
