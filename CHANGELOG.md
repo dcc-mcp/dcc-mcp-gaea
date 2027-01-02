@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.1.5](https://github.com/dcc-mcp/dcc-mcp-gaea/compare/v0.1.4...v0.1.5) (2027-01-02)
+
+
+### Bug Fixes
+
+* **ci:** pin vx-just-toolchain workflow to vx-org release ([054993c](https://github.com/dcc-mcp/dcc-mcp-gaea/commit/054993cfa0fe6f96458727171267b188a79f968d))
+
+
+### Documentation
+
+* refresh the generated DCC Buddy host matrix pointer ([f1111c4](https://github.com/dcc-mcp/dcc-mcp-gaea/commit/f1111c42e82afdc24bcad6c79df969d049c971ba))
+* refresh the generated DCC Buddy host matrix pointer ([2b7ad54](https://github.com/dcc-mcp/dcc-mcp-gaea/commit/2b7ad54825d5724547427224826de933f2212c3f))
+
 ## [0.1.4](https://github.com/dcc-mcp/dcc-mcp-gaea/compare/v0.1.3...v0.1.4) (2026-12-13)
 
 
